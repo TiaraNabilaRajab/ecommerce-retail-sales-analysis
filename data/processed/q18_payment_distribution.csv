@@ -1,0 +1,4 @@
+payment_method,transaction_count,transactions_percentage,total_amount,amount_percentage
+card,75865,71.99,49710716.93,72.12
+paypal,21058,19.98,13673939.06,19.84
+bank_transfer,8465,8.03,5541944.87,8.04

@@ -1,0 +1,3 @@
+payment_status,total_transactions,percentage_of_transactions,total_amount,avg_transaction_amount
+succeeded,97024,92.06,63458562.67,654.05
+failed,8364,7.94,5468038.19,653.76

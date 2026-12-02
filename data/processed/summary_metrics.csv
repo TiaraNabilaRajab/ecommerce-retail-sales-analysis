@@ -1,0 +1,21 @@
+metric_name,value,status
+Total Net Sales,"$59,887,880.40",Good
+Total Orders,"100,000",Complete
+Active Customers,"19,868",Good
+Product Categories,6,Well-Balanced
+Unique Products,"1,200",Well-Diversified
+Order Completion Rate,89.11%,Good
+Payment Success Rate,92.06%,Good
+Refund Rate,5.35%,Normal
+Average Order Value,$677.26,Healthy
+Average Customer LTV,"$3,015.82",Acceptable
+Repeat Customers %,55%,Needs Improvement
+One-Time Buyers %,45%,Opportunity
+Analysis Period (months),36,Complete
+Peak Sales Month,March 2023,Peak
+Lowest Sales Month,February 2023,Low
+Total Refund Amount,"$3,387,902.65",Normal
+Top Product Category,Apparel (16.47%),Balanced
+Top Payment Method,Card/PayPal/Bank,Distributed
+Failed Payments %,7.94%,Acceptable
+Cancelled Orders %,2.98%,Low

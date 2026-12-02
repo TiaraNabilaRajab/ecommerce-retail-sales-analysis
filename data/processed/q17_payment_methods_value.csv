@@ -1,0 +1,4 @@
+payment_method,total_transactions,total_payment_amount,successful_payment_amount,failed_payment_amount,success_rate_percentage
+card,75865,49710716.93,45777158.43,3933558.5,92.09
+paypal,21058,13673939.06,12618864.73,1055074.33,92.28
+bank_transfer,8465,5541944.87,5062539.51,479405.36,91.35

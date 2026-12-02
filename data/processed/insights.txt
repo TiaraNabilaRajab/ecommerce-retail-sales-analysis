@@ -1,0 +1,172 @@
+RETAIL BUSINESS PERFORMANCE ANALYSIS - INSIGHTS SUMMARY
+======================================================================
+
+ANALYSIS PERIOD: January 2023 - December 2025 (36 months)
+DATA VOLUME: 100,000 orders, 20,000 customers, 1,200 products
+
+======================================================================
+A. SALES PERFORMANCE
+======================================================================
+
+KEY METRICS:
+- Total Successful Payments: $63,458,562.67
+- Total Refunds: $3,570,682.27 (5.63%)
+- Total Net Sales: $59,887,880.40
+- Average Order Value: $677.26
+- Order Completion Rate: 89.11% [GOOD]
+
+FINDINGS:
+[OK] Penjualan stabil dengan rata-rata $1,661,330/bulan
+[OK] 89% pesanan diselesaikan tanpa masalah (high fulfillment rate)
+[OK] Penjualan tertinggi: March 2023 ($1,814,079.81)
+[OK] Penjualan terendah: February 2023 ($1,532,240.67)
+[XX] Tidak ada pola musiman yang signifikan
+
+REKOMENDASI:
+- Maintain current fulfillment operations
+- Investigate seasonal opportunities
+- Focus on improving the 11% problem orders (cancellations/refunds)
+
+======================================================================
+B. PRODUCT PERFORMANCE
+======================================================================
+
+KEY METRICS:
+- Number of Categories: 6 (equally balanced)
+- Apparel: 16.47% | Outdoors: 16.21% | Electronics: 16.17%
+- Beauty: 16.12% | Office: 15.77% | Home: 15.12%
+- Average Profit Margin: ~30.5%
+
+FINDINGS:
+[OK] Sempurna balanced portfolio (masing-masing 15-17% penjualan)
+[OK] Tidak ada kategori yang over-dependent
+[OK] Margin sehat di semua kategori
+[XX] Home category memiliki margin terendah (27.6%)
+
+REKOMENDASI:
+- Maintain diversified product mix
+- Optimize pricing untuk Home category (increase margin 2-3%)
+- Expand high-performing sub-categories
+
+======================================================================
+C. CUSTOMER PERFORMANCE
+======================================================================
+
+KEY METRICS:
+- Total Active Customers: 19,868 (99.49% successful orders)
+- Average Customer Lifetime Value: $3,015.82
+- Repeat Customers: 55% (2+ purchases)
+- One-Time Buyers: 45% (high opportunity)
+
+BREAKDOWN:
+- One-Time Buyer: 44.90% (8,924 customers)
+- 2-5 Purchases: 36.46% (7,245 customers)
+- 6-10 Purchases: 11.02% (2,189 customers)
+- 11+ Purchases: 7.60% (1,510 customers)
+
+FINDINGS:
+[OK] 99.49% pelanggan dengan completed orders (excellent success rate)
+[OK] High-value customers spending $5,500 - $12,000+
+[XX] 45% one-time buyers = major retention opportunity
+[XX] Only 7.6% highly loyal customers (11+ purchases)
+
+REKOMENDASI:
+1. PRIORITY: Develop loyalty program -> Target increase repeat to 70%+ 
+2. Analyze churn reasons untuk one-time buyers
+3. Personalized retention campaigns untuk high-value customers
+4. Expected ROI: +$5-10M additional annual revenue
+
+======================================================================
+D. PAYMENT PERFORMANCE
+======================================================================
+
+KEY METRICS:
+- Payment Success Rate: 92.06% (97,024 successful)
+- Payment Failure Rate: 7.94% (8,364 failed)
+- 3 Payment Methods: Card, PayPal, Bank Transfer
+- Average Transaction: $654.05 (success) vs $653.76 (failed)
+
+FINDINGS:
+[OK] 92% success rate is normal untuk industry
+[OK] Payment methods well-distributed
+[OK] Consistent transaction value across methods
+[XX] 7.94% failed payments = $5.46M lost opportunity
+
+REKOMENDASI:
+- Implement auto-retry mechanism untuk failed payments
+- Analyze failure patterns by payment method
+- Expected recovery: +$500K - $1M annually
+
+======================================================================
+E. REFUND & CANCELLATION ANALYSIS
+======================================================================
+
+KEY METRICS:
+- Cancelled Orders: 2,976 (2.98%)
+- Refunded Orders: 2,693 (2.69%)
+- Partially Refunded: 5,217 (5.22%)
+- Total Refund Amount: $3,387,902.65
+- Overall Refund Rate: 5.35% (normal for e-commerce)
+
+REFUND REASONS:
+1. Damaged Items: 25.8% ($845,807) <- PRIORITY
+2. Customer Return: 25.2% ($884,582)
+3. Duplicate Orders: 25.2% ($846,799) <- PRIORITY
+4. Late Delivery: 23.8% ($810,715) <- PRIORITY
+
+FINDINGS:
+[OK] 5.35% refund rate is acceptable (industry average 3-7%)
+[XX] 3 main causes account for 74.7% of refunds
+[XX] Quality control, inventory, and logistics all need improvement
+
+REKOMENDASI:
+1. Quality Control: Reduce damaged items from 26% to <5%
+   - Improve packaging standards
+   - Expected saving: -$750K annually
+   
+2. Inventory System: Prevent duplicate orders
+   - Audit system for redundancies
+   - Expected saving: -$850K annually
+   
+3. Logistics Partnership: Reduce late delivery to <1.5%
+   - Partner with more reliable provider
+   - Expected saving: -$800K annually
+
+TOTAL POTENTIAL SAVINGS: ~$2.4M annually
+
+======================================================================
+OVERALL BUSINESS HEALTH
+======================================================================
+
+STRENGTHS:
+[OK] Stable sales revenue ($59.9M)
+[OK] Well-balanced product portfolio
+[OK] High order completion rate (89%)
+[OK] Good payment processing (92% success)
+[OK] Acceptable refund rate (5.35%)
+
+OPPORTUNITIES:
+[XX] Customer retention (55% repeat vs 70% target)
+[XX] Quality & fulfillment (5.35% refund rate -> target 3%)
+[XX] Failed payment recovery ($5.46M opportunity)
+
+PRIORITY ACTIONS:
+1. Loyalty program (impact: +$5-10M revenue)
+2. Quality improvements (impact: -$2.4M costs)
+3. Payment auto-retry (impact: +$500K recovery)
+
+======================================================================
+NEXT STEPS
+======================================================================
+
+1. Present findings to stakeholder
+2. Develop action plan for top 3 priorities
+3. Set 6-month targets for improvement
+4. Implement tracking dashboard for KPIs
+5. Schedule quarterly business reviews
+
+======================================================================
+Data Quality: 100% (No missing values or duplicates)
+Analysis Date: December 2, 2026
+Data Coverage: 36 months (Jan 2023 - Dec 2025)
+Confidence Level: High

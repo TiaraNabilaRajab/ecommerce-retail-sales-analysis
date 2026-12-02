@@ -1,0 +1,4 @@
+payment_method,total_transactions,percentage_of_transactions,successful_transactions,failed_transactions
+card,75865,71.99,69853,6012
+paypal,21058,19.98,19434,1624
+bank_transfer,8465,8.03,7737,728

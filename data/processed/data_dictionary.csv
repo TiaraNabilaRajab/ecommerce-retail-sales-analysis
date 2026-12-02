@@ -1,0 +1,25 @@
+file_name,business_area,question_num,description
+q01_total_sales.csv,Sales,Q1,Total penjualan yang dihasilkan perusahaan
+q02_monthly_trend.csv,Sales,Q2,Tren penjualan setiap bulan
+q03_highest_lowest_month.csv,Sales,Q3,Bulan dengan penjualan tertinggi dan terendah
+q04_order_status.csv,Sales,Q4,Jumlah pesanan berdasarkan statusnya
+q05_aov.csv,Sales,Q5,Rata-rata nilai transaksi (AOV)
+q06_top_products_qty.csv,Products,Q6,Produk yang paling banyak terjual
+q07_top_products_value.csv,Products,Q7,Produk dengan nilai penjualan tertinggi
+q08_category_performance.csv,Products,Q8,Kategori produk dengan penjualan tertinggi
+q09_category_comparison.csv,Products,Q9,Perbandingan performa penjualan antar kategori
+q10_pricing_analysis.csv,Products,Q10,Perbandingan harga jual dan biaya produk
+q11_customer_count.csv,Customers,Q11,Jumlah pelanggan yang melakukan transaksi
+q12_top_customers_value.csv,Customers,Q12,Pelanggan dengan total nilai transaksi terbesar
+q13_top_customers_frequency.csv,Customers,Q13,Pelanggan yang paling sering melakukan pembelian
+q14_customer_lifetime_value.csv,Customers,Q14,Rata-rata nilai transaksi setiap pelanggan
+q15_repeat_customers.csv,Customers,Q15,Jumlah pelanggan yang melakukan pembelian berulang
+q16_payment_methods.csv,Payments,Q16,Metode pembayaran paling banyak digunakan
+q17_payment_methods_value.csv,Payments,Q17,Metode pembayaran dengan total nilai transaksi tertinggi
+q18_payment_distribution.csv,Payments,Q18,Distribusi transaksi berdasarkan metode pembayaran
+q19_payment_status.csv,Payments,Q19,Status pembayaran berdasarkan data yang tersedia
+q20_cancelled_orders.csv,Refunds,Q20,Jumlah pesanan yang dibatalkan
+q21_refunded_orders.csv,Refunds,Q21,Jumlah pesanan yang mengalami refund
+q22_refund_summary.csv,Refunds,Q22,Total nilai refund
+q23_refund_by_category.csv,Refunds,Q23,Produk atau kategori dengan refund tertinggi
+q24_refund_trend.csv,Refunds,Q24,Tren refund dan pembatalan setiap bulan

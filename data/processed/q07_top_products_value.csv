@@ -1,0 +1,11 @@
+product_id,product_name,category,total_quantity_sold,total_sales_value,avg_unit_price
+P00733,Apparel Item 0733,apparel,309,141954.86,477.95
+P00477,Home Item 0477,home,308,137456.12,462.4
+P00536,Electronics Item 0536,electronics,327,136672.76,432.99
+P00068,Electronics Item 0068,electronics,323,135935.72,433.66
+P00261,Home Item 0261,home,309,134332.49,449.43
+P00257,Beauty Item 0257,beauty,313,130588.26,432.73
+P01010,Electronics Item 1010,electronics,291,129012.02,457.65
+P00625,Apparel Item 0625,apparel,284,126190.5,457.6
+P00039,Home Item 0039,home,305,125215.16,424.6
+P00086,Electronics Item 0086,electronics,289,125095.1,446.11

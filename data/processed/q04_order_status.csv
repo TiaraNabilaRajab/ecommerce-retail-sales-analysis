@@ -1,0 +1,5 @@
+order_status,total_orders,total_order_value,percentage
+completed,89114,58393630.56,89.11
+partially_refunded,5217,3351179.16,5.22
+cancelled,2976,1906021.49,2.98
+refunded,2693,1713752.95,2.69
